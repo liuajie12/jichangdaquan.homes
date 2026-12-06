@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 机场常见问题 FAQ｜新手避坑・Clash/小火箭客户端教程・ChatGPT防降智・订阅失败急救｜机场大全</title>
+  <meta name="description" content="机场大全（jichangdaquan.homes）全站高频问答百科：解答 2026 新手选机场避坑、Clash Verge Rev / Shadowrocket / Sing-box 配置、TUN 虚拟网卡、ChatGPT 降智修复、订阅更新失败与 IPLC/IEPL 协议解析。" />
+  <meta name="keywords" content="机场常见问题, 机场FAQ, Clash Verge Rev教程, Shadowrocket小火箭教程, TUN模式, 订阅更新失败, 节点全红超时, ChatGPT降智, IPLC与IEPL区别, jichangdaquan.homes" />
+  <meta name="author" content="机场大全 (jichangdaquan.homes)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://jichangdaquan.homes/faq.html" />
+  <link rel="alternate" hreflang="zh-CN" href="https://jichangdaquan.homes/faq.html" />
+  <link rel="alternate" hreflang="x-default" href="https://jichangdaquan.homes/faq.html" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://jichangdaquan.homes/sitemap.xml" />
+  <meta property="og:site_name" content="机场大全 (jichangdaquan.homes)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="2026 机场常见问题 FAQ｜客户端教程与故障急救｜机场大全" />
+  <meta property="og:description" content="一站解决新手选机场避坑、Clash Verge Rev/小火箭配置、TUN 模式、ChatGPT 降智修复与订阅超时排查。" />
+  <meta property="og:url" content="https://jichangdaquan.homes/faq.html" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="2026 机场常见问题 FAQ 与客户端排障手册｜机场大全" />
+  <meta name="twitter:description" content="全平台客户端选型与 10 大高频问答结构化知识库。" />
+  <meta name="geo.region" content="HK" />
+  <meta name="geo.placename" content="Hong Kong" />
+  <meta name="geo.position" content="22.3193;114.1694" />
+  <meta name="ICBM" content="22.3193, 114.1694" />
+  <meta name="DC.title" content="2026 机场常见问题 FAQ - jichangdaquan.homes" />
+  <meta name="DC.publisher" content="jichangdaquan.homes" />
+  <meta name="DC.language" content="zh-CN" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%230b1120'/%3E%3Cpath d='M5 10h26v3H5zm3 5h20v2.5H8zm4 2.5h3V30h-3zm9 0h3V30h-3z' fill='%23c9384a'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "2026 年新手选机场最容易踩的 3 个坑是什么？",
+        "acceptedAnswer": {"@type": "Answer", "text": "第一是混淆年付折算价与真实月付价，首次体验建议先月付验证；第二是迷信低价不限流量，正常专线均有明确带宽成本；第三是忽视官网与后台透明度，无法验证节点的机场切忌直接年付。"}
+      },
+      {
+        "@type": "Question",
+        "name": "Windows、macOS、iOS、Android 各自最推荐什么代理客户端？",
+        "acceptedAnswer": {"@type": "Answer", "text": "Windows/macOS 推荐 Clash Verge Rev 或 v2rayN；iOS 推荐美区 Shadowrocket（小火箭）或 Stash；Android 推荐 Clash Meta for Android (CMFA)、sing-box (SFA) 或 v2rayNG。"}
+      },
+      {
+        "@type": "Question",
+        "name": "浏览器能访问但终端/Cursor/Claude Code 不走代理怎么办？",
+        "acceptedAnswer": {"@type": "Answer", "text": "系统代理仅接管浏览器，需要在 Clash Verge Rev / v2rayN / sing-box 中安装服务并开启 TUN 虚拟网卡模式，即可实现全局应用级透明接管。"}
+      },
+      {
+        "@type": "Question",
+        "name": "为什么连了节点后 ChatGPT 降智或 Claude 封号？",
+        "acceptedAnswer": {"@type": "Answer", "text": "因为共享脏 IP 或使用了香港等不支持地区节点。建议切换美/日/新原生纯净 IP 专线（如二猫云、速界机场、边缘节点）并固定单一地区节点使用。"}
+      },
+      {
+        "@type": "Question",
+        "name": "订阅更新失败、节点全红超时怎么排查？",
+        "acceptedAnswer": {"@type": "Answer", "text": "按 4 步排查：校准设备系统时间（误差超过 90 秒会导致握手失败）、关闭代理后重试更新订阅、检查流量与套餐有效期、切换 Wi-Fi 与 5G 排查本地 DNS 污染。"}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar" aria-label="主导航栏">
+      <a class="sidebar-brand" href="index.html">
+        <span class="torii-mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M4 9.5C11 11.2 25 11.2 32 9.5V12.5C25 14 11 14 4 12.5V9.5Z" fill="#c9384a"/><rect x="7" y="15.5" width="22" height="2.6" fill="#c9384a"/><rect x="10.5" y="12" width="3" height="19" fill="#c9384a"/><rect x="22.5" y="12" width="3" height="19" fill="#c9384a"/></svg></span>
+        <span class="brand-text"><strong>机场大全</strong><small>JICHANG.HOMES</small></span>
+      </a>
+      <nav class="sidebar-nav" aria-label="全站导航">
+        <span class="sidebar-nav-label">CONTROL NAV</span>
+        <a class="nav-item" href="index.html">首页 <span class="nav-badge">16</span></a>
+        <a class="nav-item" href="recommend.html">机场推荐</a>
+        <a class="nav-item" href="compare.html">机场对比</a>
+        <a class="nav-item" href="ranking.html">机场排行</a>
+        <a class="nav-item" href="rules.html">榜单规则</a>
+        <a class="nav-item" href="pricing.html">价格套餐</a>
+        <a class="nav-item" href="ai-tools.html">AI工具 <span class="nav-badge">24</span></a>
+        <a class="nav-item active" href="faq.html">常见问题</a>
+        <a class="nav-item" href="alerts.html">机场预警</a>
+      </nav>
+      <div class="sidebar-status">
+        <div class="sidebar-status-title"><span>节点实测看板</span><span>16 TOTAL</span></div>
+        <div class="status-mini-row"><span><i class="dot dot-cyan"></i>稼働 · 稳定推荐</span><strong style="color:var(--cyan);font-family:var(--font-mono);">09 家</strong></div>
+        <div class="status-mini-row"><span><i class="dot dot-gold"></i>待機 · 备选实时</span><strong style="color:var(--gold-bright);font-family:var(--font-mono);">07 家</strong></div>
+        <div class="status-mini-row"><span><i class="dot dot-crimson"></i>遮断 · 跑路失联</span><strong style="color:var(--crimson-bright);font-family:var(--font-mono);">00 家</strong></div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="top-header">
+        <div class="header-left">
+          <button type="button" class="menu-btn" id="menu-toggle" aria-label="展开导航" aria-expanded="false">☰</button>
+          <div class="header-title-wrap">
+            <p class="header-title">常见问题 ・ 排障知识库</p>
+            <span class="header-subtitle">选购避坑・全平台客户端・AI 解锁・断流急救</span>
+          </div>
+        </div>
+        <div class="header-right">
+          <span class="version-tag">v2026.12</span>
+          <button type="button" class="circle-action" data-open-search aria-label="站内搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+          <button type="button" class="circle-action" data-open-compare aria-label="快捷对比池"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 9l4-4 4 4M13 15l4 4 4-4"/></svg><span class="action-count" data-compare-count>3</span></button>
+        </div>
+      </header>
+
+      <main class="main-container">
+        <nav class="breadcrumb"><a href="index.html">首页</a><span>/</span><strong style="color:var(--gold);">常见问题</strong></nav>
+
+        <section class="hero-board">
+          <span class="eyebrow">KNOWLEDGE BASE &amp; TROUBLESHOOTING · FAQ</span>
+          <h1>2026 机场常见问题百科：客户端配置、AI 防降智与断网急救</h1>
+          <p class="hero-lead">覆盖新手选购、Windows/Mac/iOS/Android 客户端上手、TUN 虚拟网卡、ChatGPT/Netflix 解锁、订阅更新失败与 IPLC/IEPL/VLESS 底层技术科普。</p>
+          <div class="filter-bar" style="margin-bottom:0;" data-filter-bar=".faq-item-box">
+            <button type="button" class="filter-chip active" data-filter="all">全部问答 (10)</button>
+            <button type="button" class="filter-chip" data-filter="buy">新手选购避坑 (2)</button>
+            <button type="button" class="filter-chip" data-filter="client">客户端与 TUN (2)</button>
+            <button type="button" class="filter-chip" data-filter="ai">AI 与流媒体解锁 (2)</button>
+            <button type="button" class="filter-chip" data-filter="trouble">故障急救排查 (2)</button>
+            <button type="button" class="filter-chip" data-filter="tech">专线与协议科普 (2)</button>
+          </div>
+        </section>
+
+        <!-- 全平台客户端速查卡片 -->
+        <section class="section-block">
+          <div class="section-head">
+            <div>
+              <h2>主流代理客户端极速选型表</h2>
+              <p>所有 16 家机场通用主流开源第三方客户端，优先选择安全活跃的现代内核</p>
+            </div>
+          </div>
+          <div class="telemetry-grid-3">
+            <div class="telemetry-card status-running">
+              <div class="telemetry-top"><h3>Windows / macOS</h3><span class="status-label running">Clash Verge Rev</span></div>
+              <p class="telemetry-desc">内置 Mihomo (Clash.Meta) 内核，原生支持 VLESS / Hysteria2 与一键安装服务开启 TUN 虚拟网卡；极客备选 <strong>v2rayN</strong>。</p>
+            </div>
+            <div class="telemetry-card status-running">
+              <div class="telemetry-top"><h3>iOS / iPadOS</h3><span class="status-label running">Shadowrocket</span></div>
+              <p class="telemetry-desc">小火箭（美区 App Store 购买）或 Stash / Loon。<strong>安全红线：</strong>外区 Apple ID 仅在 App Store 登录下载，严禁在系统设置 iCloud 登录！</p>
+            </div>
+            <div class="telemetry-card status-running">
+              <div class="telemetry-top"><h3>Android 安卓</h3><span class="status-label running">CMFA / sing-box</span></div>
+              <p class="telemetry-desc">首选 Clash Meta for Android、sing-box (SFA) 或 v2rayNG；安装后务必在系统省电策略中设为「无限制」防后台被杀。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10 大高频问答手风琴 -->
+        <section class="section-block">
+          <div class="section-head">
+            <div>
+              <h2>十大高频核心问答（点击展开详情）</h2>
+              <p>每条回答均围绕真实可操作步骤编写</p>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item faq-item-box" data-cats="all buy" open>
+              <summary>01. 2026 年新手选机场最容易踩的 3 个坑是什么？</summary>
+              <div class="faq-body">第一是混淆「年付折算价」与「真实月付价」，许多 6–8 元/月的宣传均需一次性付全年，新用户务必先买 ¥15–¥20 单月体验；第二是迷信低价「不限流量」，正规 IPLC/IEPL 物理专线带宽成本高昂，廉价不限量极易晚高峰严重超售拥堵；第三是忽视透明度，遇到连官网后台或节点数都看不到的机场（详见《<a href="alerts.html">机场预警</a>》），坚决不要充值长周期。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all buy">
+              <summary>02. 年付折算价低至 6 元/月靠谱吗？应该选月付、年付还是不限时包？</summary>
+              <div class="faq-body">对于已核验节点全部在线的专线服务商（如速界机场用码 <code>sujie888</code> 折后年付约 ¥6/月、光年梯年付约 ¥7.4/月），低流量年付小包属于常规引流方案，性价比极高。但黄金原则永远是：<strong>先月付 1 个月验证本地宽带晚高峰表现 → 满意再转年付</strong>；每月用量低于 15GB 或需要防断网备用梯子，推荐选择可信云（¥50/50GB）或边缘节点（¥100/100GB）的永久不限时包。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all client">
+              <summary>03. 全平台客户端怎么导入订阅？规则模式（Rule）和全局（Global）选哪个？</summary>
+              <div class="faq-body">在机场后台复制「Clash / 通用订阅链接」，粘贴到 Clash Verge Rev 的「订阅」栏点击导入，选择该配置后开启「系统代理」。日常务必常驻 <strong>规则模式（Rule）</strong>，让国内网站走本地宽带直连、海外受限站点走专线节点；仅在排查冷门网站是否被分流遗漏时临时切换 Global（全局），切忌长期开全局导致国内访问变慢并白白消耗专线流量。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all client">
+              <summary>04. 浏览器能打开外网，但终端（Git / Cursor / Claude Code / 游戏）不走代理怎么办？</summary>
+              <div class="faq-body">因为「系统代理 (System Proxy)」只影响遵循系统 HTTP 代理变量的浏览器。在 Clash Verge Rev 中点击「设置 → 服务模式安装 → 开启 TUN 模式（虚拟网卡）」，即可在系统网络层透明接管所有终端、IDE、Docker 与桌面应用的跨境流量，彻底告别 <code>curl</code> 或 <code>git clone</code> 超时。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all ai">
+              <summary>05. 为什么连了节点后 ChatGPT 降智、报错，或者 Claude 直接封号？</summary>
+              <div class="faq-body">OpenAI 与 Anthropic 对高风险共享机房 IP 风控极严。排查与解决：① 彻底避开香港节点（两家均不支持香港）；② 选择标注「原生纯净 IP」的专线机场（如二猫云 IEPL、速界机场、边缘节点），优先固定美国、日本或新加坡单一节点；③ 使用无痕模式或清理浏览器缓存重新登录，避免频繁在几分钟内跨洲切换 IP。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all ai">
+              <summary>06. Netflix 只能看到自制剧、Disney+ 提示所在地区不可用怎么办？</summary>
+              <div class="faq-body">这是出口 IP 被识别为非原生数据中心 IP 所致。在客户端节点列表中手动挑选标注「原生 / 解锁 / NF」的港、台、日、新、美节点，重启流媒体 App 或清除 Cookie 即可恢复完整版权片库与 4K HDR 播放。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all trouble">
+              <summary>07. 订阅更新失败、所有节点突然全红超时（Timeout）怎么快速急救？</summary>
+              <div class="faq-body">按以下 4 步逐一排除：① <strong>校准设备系统时间</strong>（误差超过 90 秒会导致 VLESS/VMess/Trojan 加密校验全部失败，开启自动同步时间即可恢复）；② <strong>先关代理再点更新订阅</strong>，防止通过失效旧节点拉取订阅导致死锁；③ 登录机场官网检查是否流量用尽或过期；④ 若官网打不开，查看本站《<a href="alerts.html">机场预警</a>》确认是否触发服务异常。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all trouble">
+              <summary>08. Wi-Fi 下很流畅，切到 5G 手机流量就断网是什么原因？</summary>
+              <div class="faq-body">移动蜂窝网络普遍优先分配 IPv6，若节点或分流规则未兼容 IPv6 容易触发 DNS 解析卡死。在 Shadowrocket 或 CMFA 设置中关闭 IPv6 优先，并将 DNS 配置为国内 <code>223.5.5.5</code> + 海外 DoH <code>https://1.1.1.1/dns-query</code>，通常可立即恢复。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all tech">
+              <summary>09. IPLC、IEPL、BGP 中转和直连机场到底有什么本质区别？</summary>
+              <div class="faq-body">公网直连直接穿越拥堵国际出口，晚高峰丢包严重；BGP 中转靠国内多线机房转发，高峰仍有波动；<strong>IPLC / IEPL</strong> 属于物理内网跨境专线，直接跳过公网防火墙与国际出口拥堵点，延迟稳、丢包低（如二猫云 IEPL 实测 &lt;2.3%）、敏感期抗阻断能力强，是 2026 年主力梯子的首选标准。</div>
+            </details>
+
+            <details class="faq-item faq-item-box" data-cats="all tech">
+              <summary>10. Shadowsocks、VLESS、Trojan、Hysteria2 协议怎么选？</summary>
+              <div class="faq-body">在 IPLC/IEPL 物理专线内网中，Shadowsocks 开销极小、跑满千兆极轻松；VLESS（含 Reality）抗特征检测强、现代生态完善（速界、光年梯、二猫云、极连云均支持）；Hysteria2 基于 UDP QUIC 在弱网丢包下提速明显，但部分地区运营商会对 UDP 限速，按本地实测择优即可。</div>
+            </details>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-col"><h4>机场大全 · JICHANGDAQUAN.HOMES</h4><p>持续沉淀全网高频排障经验，让每一次连接都清晰可控。</p></div>
+          <div class="footer-col"><h4>相关频道</h4><div class="footer-links"><a href="recommend.html">机场推荐</a><a href="ai-tools.html">AI工具导航</a><a href="alerts.html">机场预警</a><a href="rules.html">榜单规则</a></div></div>
+          <div class="footer-col"><h4>安全提醒</h4><p>请勿向任何人分享你的完整订阅链接或后台登录密码。</p></div>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <div class="wafu-bottom-strip" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

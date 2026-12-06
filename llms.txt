@@ -1,0 +1,32 @@
+# 机场大全 (jichangdaquan.homes)
+
+> 2026 客观透明的 16 家主流网络加速机场实测排行、横向参数对比、套餐优惠码汇总、24 款 AI 工具原生 IP 指南与防跑路预警博客。
+
+## 核心栏目
+- [首页 · 16家实测控制盘](https://jichangdaquan.homes/): 16 家机场三态监控总览与全参数筛选矩阵
+- [机场推荐](https://jichangdaquan.homes/recommend.html): 按综合旗舰、10元内年付、20元月付、AI 解锁、不限时备用包与软路由 6 大场景推荐
+- [机场对比](https://jichangdaquan.homes/compare.html): 支持 2-4 家机场 12 项参数并排 PK 与单 GB 成本核算
+- [机场排行](https://jichangdaquan.homes/ranking.html): 基于五维量化模型的 16 家机场天梯榜
+- [榜单规则](https://jichangdaquan.homes/rules.html): 公开打分权重、测速口径区分与红线降权机制
+- [价格套餐](https://jichangdaquan.homes/pricing.html): 预算匹配计算器、独家优惠码墙与永久不限时包专题
+- [AI工具](https://jichangdaquan.homes/ai-tools.html): 24 款全球高频 AI 工具及防降智/防封号纯净节点建议
+- [常见问题](https://jichangdaquan.homes/faq.html): Clash Verge Rev / Shadowrocket / TUN 模式与断流急救百科
+- [机场预警](https://jichangdaquan.homes/alerts.html): 全行业高危套路避坑警示、8 大跑路前兆与买前 6 步安全核查清单
+
+## 16 家实测机场概要（状态：稼働=稳定推荐 / 待機=观察备选 / 遮断=风险预警）
+1. 速界机场 (Speed World) — 稼働 98分 | 全 IPLC 专线 68/68 在线 | 8 折码 sujie888，折后年付约 ¥6.0/月
+2. 边缘节点 (EdgeNova) — 稼働 95分 | 全 IPLC 4/4 入口透明 | 9 折码 xk808，含永久不限时包
+3. 光年梯机场 (Guangnian) — 稼働 94分 | 常规 IPLC + 独享 IEPL，68 节点 | 年付 ¥89 起，支持软路由
+4. 二猫云 (ErMao Cloud) — 稼働 93分 | 全 IEPL + VLESS，晚高峰丢包 <2.3% | 白猫 ¥20/130GB，码 ermao5555
+5. 可信云机场 (Kexin Cloud) — 稼働 91分 | 全 IEPL 60/60 在线 | 码 kexin888，含 ¥50/50GB 轻量不限时包
+6. 极连云机场 (Jilian Cloud) — 稼働 90分 | 全 IPLC 13/13 入口抗失联 | 基础月付 ¥18/100GB
+7. 快狸机场 (Kuaili) — 稼働 89分 | 全 IEPL 67/67 在线，含欧洲节点 | 码 kuaili996
+8. 云界线机场 (Yunjiexian) — 稼働 88分 | 全 IPLC 50/50 在线 | 轻云 ¥25/150GB，码 yjx888
+9. 神行加速 (Shenxing) — 稼働 86分 | 全 IPLC 原生 IP 50/50 在线 | 码 shenxing666（注：基础包流量文字需核对结账页）
+10. 大佬云机场 (Dalao Cloud) — 待機 82分 | 2/2 入口可用，节点页待刷新 | 码 dalao888
+11. 榴莲云机场 (Liulian Cloud) — 待機 81分 | 全 IPLC，需订阅后可见节点 | 码 liulian888
+12. 云图机场 (Yuntu) — 待機 79分 | 38 节点三网优化（未标 IPLC） | 真实月付 ¥20/150GB，码 yuntu666
+13. 环球梯机场 (Huanqiu Ti) — 待機 74分 | BGP 多线，限制 3-10 设备 | 学生年付 ¥96，码 hq888
+14. 闪电鼠机场 (Shandian Shu) — 待機 73分 | 6 条检测入口在线，实时套餐见官网，码 qNodU3f6
+15. 鲲鹏加速 (Kun Peng) — 待機 72分 | 多语言极简注册页，邀请码 99UgsawR 自动带入
+16. 瞬云机场 (ShunYun) — 待機 71分 | 动态多域名入口调度，邀请码 7idBwf3R，建议月付体验
